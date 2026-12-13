@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <span class="date-badge">${announcement.date}</span>
                         <h4>${announcement.title}</h4>
                         <p>${preview}</p>
-                        <a href="announcements/announcements.html">Read Full Announcement <i class="fas fa-arrow-right" style="margin-left: 10px;"></i></a>
+                        <a href="announcements/index.html">Read Full Announcement <i class="fas fa-arrow-right" style="margin-left: 10px;"></i></a>
                     </div>
                 `;
                 latestAnnSection.style.display = 'block';
